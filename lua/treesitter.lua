@@ -1,6 +1,6 @@
-vim.api.nvim_create_autocmd('FileType', {
-  pattern = { 'typescript', 'typescriptreact', 'tsx' },
-  callback = function()
-    vim.treesitter.start()
-  end,
-})
+-- vim.api.nvim_create_autocmd('FileType', {
+--   pattern = { 'typescript', 'typescriptreact', 'tsx', 'go', 'json', 'wgsl' },
+--   callback = function()
+--     vim.treesitter.start()
+--   end,
+-- })
